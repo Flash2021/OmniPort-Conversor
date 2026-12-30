@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+converter/ferramentas/ps2_recomp
+*.iso
+*.elf
+obra/
+convertido/

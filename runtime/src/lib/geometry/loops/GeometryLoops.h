@@ -1,0 +1,36 @@
+#pragma once
+namespace b10or::geometry {struct GeometryContext;
+bool tryLoop_3_0528(GeometryContext&);
+bool tryLoop_3_0c98(GeometryContext&);
+bool tryLoop_3_14b0(GeometryContext&);
+bool tryLoop_3_17d8(GeometryContext&);
+bool tryLoop_3_1aa0(GeometryContext&);
+bool tryLoop_3_2bb0(GeometryContext&);
+bool tryLoop_3_2f10(GeometryContext&);
+bool tryLoop_3_3208(GeometryContext&);
+bool tryLoop_3_35a0(GeometryContext&);
+bool tryLoop_3_3990(GeometryContext&);
+bool tryLoop_4_0760(GeometryContext&);
+bool tryLoop_4_0b80(GeometryContext&);
+bool tryLoop_5_0508(GeometryContext&);
+bool tryLoop_5_0a68(GeometryContext&);
+bool tryLoop_5_0e98(GeometryContext&);
+bool tryLoop_5_14f8(GeometryContext&);
+bool tryLoop_5_18f8(GeometryContext&);
+bool tryLoop_5_1c20(GeometryContext&);
+bool tryLoop_5_1ee8(GeometryContext&);
+bool tryLoop_5_2ff8(GeometryContext&);
+bool tryLoop_5_3358(GeometryContext&);
+bool tryLoop_5_3650(GeometryContext&);
+bool tryLoop_5_39e8(GeometryContext&);
+bool tryLoop_7_0350(GeometryContext&);
+bool tryLoop_7_0618(GeometryContext&);
+bool tryLoop_7_0898(GeometryContext&);
+bool tryLoop_7_0dd0(GeometryContext&);
+bool tryLoop_7_1248(GeometryContext&);
+bool tryLoop_7_1798(GeometryContext&);
+bool tryLoop_7_28b8(GeometryContext&);
+bool tryLoop_7_2ab0(GeometryContext&);
+bool tryLoop_8_0260(GeometryContext&);
+bool tryLoop_8_06c8(GeometryContext&);
+}
