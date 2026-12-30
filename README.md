@@ -6,7 +6,7 @@ Transforma o executável de um jogo de PlayStation 2 em código C++ que compila 
 
 ## Refazer o Ben 10: Protector of Earth
 
-Este é o código-fonte do [Ben 10: Protector of Earth - OmniPort](https://github.com/Flash2021/Ben10-ProtectorOfEarth-OmniPort). As funções do próprio jogo não são publicadas: o conversor as gera a partir da sua ISO, e o resultado é igual ao código usado no port.
+O primeiro jogo feito com ele é o [Ben 10: Protector of Earth - OmniPort](https://github.com/Flash2021/Ben10-ProtectorOfEarth-OmniPort). As funções do próprio jogo não são publicadas: o conversor as gera a partir da sua ISO, e o resultado é igual ao código usado no port.
 
 Com a ISO americana (SLUS-21661), num Linux com g++, CMake, Ninja, Git e Python 3:
 
