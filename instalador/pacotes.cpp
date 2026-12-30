@@ -3,7 +3,7 @@
 // O que economiza: (1) .pak de textura/HUD: cada imagem sai do zstd e vai em LZMA; ao abrir, volta ao zstd (mesmo nivel = mesmos bytes, conferido
 // ao criar); (2) cgs.pak: a trilha de som original (.som) NAO vai: e refeita dos .bik que sairam da ISO da pessoa; (3) o resto em LZMA quando ajuda.
 // Formato: "PX21PCT1", u64 posicao do indice, u64 FNV do indice; pedacos; indice = arquivos {nome, bytes, modo, fnv, n} + pedacos {destino, bytes, tipo, posicao, guardado}
-#include "../px21_args_win.h" // V81w
+#include "px21_args_win.h" // V81w
 #include <algorithm>
 #include <atomic>
 #include <cstdint>
