@@ -166,7 +166,9 @@ else: # aplicar LIMPO_DIR ELF [enderecos.h]
             if topo:O[i0+1:i0+1]=nv
             elif j>i:O[p0:n[j-1][1]+1]=nv
             else:
+                p1=p0
                 while p0>i0+1 and re.match(r'\s*(// 0x|ctx->pc = 0x[0-9A-Fa-f]+u;)',O[p0-1]):p0-=1 # antes do comentario da instrucao
+                while p0<p1 and not re.match(r'\s*// 0x',O[p0]):p0+=1 # [AF28] ctx->pc sem comentario de instrucao = destino do desvio: a peca fica DEPOIS dele (a espera do quadro confere o endereco; antes, girava sem dormir)
                 O[p0:p0]=nv
         for g in sorted(set(re.findall(r'goto label_([0-9a-f]+);','\n'.join(O)))-set(re.findall(r'^\s*label_([0-9a-f]+):','\n'.join(O),re.M))): # a peca pula para um ponto que ninguem marcava
             z=next((k for k,l in enumerate(O) if re.match(r'\s*// 0x0*%s:'%g,l)),None)
